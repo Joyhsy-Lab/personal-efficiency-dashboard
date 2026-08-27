@@ -1,0 +1,12 @@
+{
+  "name": "每日心意归档 · 个人效率面板",
+  "short_name": "每日心意",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#e8f2e9",
+  "theme_color": "#e8f2e9",
+  "lang": "zh-CN",
+  "icons": [
+    {"src": "assets-cat-sticker.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
